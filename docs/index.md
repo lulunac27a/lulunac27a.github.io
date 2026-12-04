@@ -108,7 +108,9 @@ space, and a good computer programmer.
   [Documentation](https://lulunac27a.github.io/hyper-multiplier-arcade/)
 - [Darts Game in Dart](https://github.com/lulunac27a/darts-game-dart) -
   [Documentation](https://lulunac27a.github.io/darts-game-dart/)
-- [Kotlin Popcorn Game](https://github.com/lulunac27a/kotlin-popcorn-game) - [Documentation](https://lulunac27a.github.io/kotlin-popcorn-game/)
+- [Kotlin Popcorn Game](https://github.com/lulunac27a/kotlin-popcorn-game) -
+  [Documentation](https://lulunac27a.github.io/kotlin-popcorn-game/)
+- [Shell Games in Shell](https://github.com/lulunac27a/shell-game-shell) - [Documentation](https://lulunac27a.github.io/shell-game-shell/)
 ### Simple Apps
 - [Simple Web App](https://github.com/lulunac27a/simple-web-app/) -
   [Documentation](https://lulunac27a.github.io/simple-web-app/)
